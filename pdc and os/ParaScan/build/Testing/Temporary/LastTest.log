@@ -1,0 +1,34 @@
+Start testing: Dec 25 21:54 Pakistan Standard Time
+----------------------------------------------------------
+1/1 Testing: ParaScanAllTests
+1/1 Test: ParaScanAllTests
+Command: "C:/Users/PERSONAL/Desktop/pdc and os/ParaScan/build/parascan_tests.exe"
+Directory: C:/Users/PERSONAL/Desktop/pdc and os/ParaScan/build
+"ParaScanAllTests" start time: Dec 25 21:54 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+=== ParaScan Unit & Integration Test Suite ===
+Running testSha256AndThreatDetection...
+Running testSynchronizationAndDeadlockPrevention...
+Running testTaskSchedulerPolicies...
+Running testDatabaseCrudAndPersistence...
+Running testSequentialAndParallelScanning...
+Running testDistributedScanningAndFaultTolerance...
+Running testResourceMonitoring...
+Running testThreadManagerContentionAndCancellation...
+Running testPerformanceAndIntegrationScaling...
+  [Benchmark 50 files x ~128KB]
+    Sequential (1T): 1949.29 ms (25.6504 files/s)
+    Parallel   (2T): 674.936 ms, speedup=2.88811x, eff=144.405%, util=99.131%
+    Parallel   (4T): 625.896 ms, speedup=3.1144x, eff=77.8599%, util=97.3494%
+
+Results: 70 passed, 0 failed.
+<end of output>
+Test time =  13.28 sec
+----------------------------------------------------------
+Test Passed.
+"ParaScanAllTests" end time: Dec 25 21:54 Pakistan Standard Time
+"ParaScanAllTests" time elapsed: 00:00:13
+----------------------------------------------------------
+
+End testing: Dec 25 21:54 Pakistan Standard Time
